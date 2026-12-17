@@ -1,0 +1,20 @@
+{
+  "siteName": "Patch Day",
+  "games": [
+    { "name": "Atomic Heart: The CUBE", "steamId": 3230430, "color": "#ff6a5c" },
+    {
+      "name": "Path of Exile 2",
+      "steamId": 2694490,
+      "color": "#e0bd7a",
+      "patchNotesUrl": "https://www.pathofexile.com/forum/view-forum/2212"
+    },
+    { "name": "Deadlock", "steamId": 1422450, "color": "#4fd1a5" },
+    {
+      "name": "World of Warcraft: Forever",
+      "blizzardFeed": "world-of-warcraft",
+      "titleIncludes": "Forever",
+      "color": "#ff9f55",
+      "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/2o/2OT6OCC1ADEM1789963421279.png"
+    }
+  ]
+}
